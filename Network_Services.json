@@ -1,0 +1,91 @@
+[
+ {
+	"device_type": "router",
+	"vendor": "Cisco",
+	"name": "ST-00623-SW1",
+	"site": "Store 623",
+	"assignmentgroup": "NETWORK - STORE",
+	"email": "ml.networkstore@heb.com"
+ }
+
+ {
+	"device_type": "switch",
+	"vendor": "Aruba",
+	"name": "ST-00123-SW1",
+	"site": "Store 123",
+	"assignmentgroup": "NETWORK - STORE",
+	"email": "ml.networkstore@heb.com"
+ }
+
+ {
+	"device_type": "vm",
+	"vendor": "VMWare",
+	"name": "h00226a",
+	"site": "Store 226",
+	"assignmentgroup": "SERVER",
+	"email": "ml.server@heb.com"
+ }
+
+ {
+	"device_type": "access_point",
+	"vendor": "Aruba",
+	"name": "123-AP-01-MARKET-F67E",
+	"site": "Store 123",
+	"assignmentgroup": "WIRELESS",
+	"email": "ml.wireless@heb.com"
+ }
+
+ {
+	"device_type": "load_balancer",
+	"vendor": "F5",
+	"name": "AR-BIGIP-CORE",
+	"site": "Arsenal Data Center",
+	"assignmentgroup": "NETWORK - DATA CENTER",
+	"email": "ml.networkdc@heb.com"
+ }
+
+ {
+	"device_type": "wireless_lan_controller",
+	"vendor": "Cisco",
+	"name": "WO-BLD-WLC",
+	"site": "Woodlands Regional Office",
+	"assignmentgroup": "NETWORK - WIRELESS",
+	"email": "ml.wireless@heb.com"
+ }
+
+ {
+	"device_type": "Firewall",
+	"vendor": "Fortinet",
+	"name": "HO-BLD-FW1",
+	"site": "Houston Retail Support Center",
+	"assignmentgroup": "NETWORK - WHSE",
+	"email": "ml.networkwhse@heb.com"
+ }
+
+ {
+	"device_type": "esx_vm_host",
+	"vendor": "VMWare",
+	"name": "W2PESX0001234",
+	"site": "W200 Data Center",
+	"assignmentgroup": "NETWORK - WIRELESS",
+	"email": "ml.server@heb.com"
+ }
+
+ {
+	"device_type": "switch",
+	"vendor": "Aruba",
+	"name": "ST-00586-SW2",
+	"site": "Store 586",
+	"assignmentgroup": "NETWORK - STORE",
+	"email": "ml.networkstore@heb.com"
+ }
+
+ {
+	"device_type": "access_point",
+	"vendor": "Cisco",
+	"name": "SA-W207-AP01-B27C",
+	"site": "San Antonio Retail Support Center",
+	"assignmentgroup": "NETWORK - WIRELESS",
+	"email": "ml.networkdc@heb.com"
+ }
+]
